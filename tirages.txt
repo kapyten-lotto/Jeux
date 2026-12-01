@@ -2,6 +2,15 @@
 # Pour ajouter des tirages : colle les nouvelles lignes sous la bonne section, puis « Commit changes ».
 
 # GAGNANTS
+01/12/2026 ; Digital Reveil 7h ; 51 32 90 2 79
+01/12/2026 ; Digital 21h ; 69 58 84 26 18
+01/12/2026 ; Digital 22h ; 50 86 16 64 8
+01/12/2026 ; Digital 23h ; 75 90 4 65 36
+01/12/2026 ; Soleil ; 35 25 77 11 54
+01/12/2026 ; La Matinale ; 65 3 76 27 47
+01/12/2026 ; Emergence ; 7 46 81 49 1
+01/12/2026 ; Sika ; 58 25 6 75 34
+01/12/2026 ; Afterwork ; 7 32 47 44 27
 30/11/2026 ; Digital Reveil 7h ; 69 7 5 30 36
 30/11/2026 ; Soleil ; 26 67 74 55 80
 30/11/2026 ; Reveil ; 22 59 81 5 4
@@ -3147,6 +3156,15 @@
 01/01/2026 ; Day Off ; 46 74 17 44 40
 
 # MACHINE
+01/12/2026 ; Digital Reveil 7h ; 72 89 37 19 11
+01/12/2026 ; Digital 21h ; 5 62 4 49 82
+01/12/2026 ; Digital 22h ; 30 1 22 77 26
+01/12/2026 ; Digital 23h ; 6 60 76 3 16
+01/12/2026 ; Soleil ; 82 90 1 36 78
+01/12/2026 ; La Matinale ; 59 66 58 14 81
+01/12/2026 ; Emergence ; 54 47 71 24 8
+01/12/2026 ; Sika ; 40 5 49 15 85
+01/12/2026 ; Afterwork ; 14 17 35 24 20
 30/11/2026 ; Digital Reveil 7h ; 24 15 32 22 3
 30/11/2026 ; Soleil ; 10 5 87 78 14
 30/11/2026 ; Reveil ; 45 70 12 25 62
