@@ -2,6 +2,9 @@
 # Pour ajouter des tirages : colle les nouvelles lignes sous la bonne section, puis « Commit changes ».
 
 # GAGNANTS
+05/12/2026 ; Diamant ; 7 48 43 66 73
+05/12/2026 ; Moaye ; 76 14 24 70 88
+05/12/2026 ; Afterwork ; 17 13 48 90 11
 05/12/2026 ; Special Weekend 3h ; 61 17 57 5 2
 05/12/2026 ; Digital Reveil 7h ; 79 37 14 11 55
 05/12/2026 ; Soleil ; 18 25 70 49 3
@@ -3188,6 +3191,9 @@
 01/01/2026 ; Day Off ; 46 74 17 44 40
 
 # MACHINE
+05/12/2026 ; Diamant ; 53 87 59 26 37
+05/12/2026 ; Moaye ; 34 87 84 49 77
+05/12/2026 ; Afterwork ; 19 66 24 18 85
 05/12/2026 ; Special Weekend 3h ; 54 62 81 22 65
 05/12/2026 ; Digital Reveil 7h ; 70 90 71 52 40
 05/12/2026 ; Soleil ; 55 75 65 50 38
