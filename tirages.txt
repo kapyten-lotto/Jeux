@@ -2,6 +2,9 @@
 # Pour ajouter des tirages : colle les nouvelles lignes sous la bonne section, puis « Commit changes ».
 
 # GAGNANTS
+08/12/2026 ; Digital 21h ; 77 43 38 39 41
+08/12/2026 ; Digital 22h ; 26 90 67 48 21
+08/12/2026 ; Digital 23h ; 48 41 45 38 9
 08/12/2026 ; Soleil ; 47 29 7 74 62
 08/12/2026 ; La Matinale ; 20 63 4 49 5
 08/12/2026 ; Emergence ; 14 18 68 87 53
@@ -3220,6 +3223,9 @@
 01/01/2026 ; Day Off ; 46 74 17 44 40
 
 # MACHINE
+08/12/2026 ; Digital 21h ; 89 80 18 78 59
+08/12/2026 ; Digital 22h ; 28 45 87 75 84
+08/12/2026 ; Digital 23h ; 63 31 32 6 84
 08/12/2026 ; Soleil ; 3 1 13 66 36
 08/12/2026 ; La Matinale ; 17 8 1 10 2
 08/12/2026 ; Emergence ; 60 39 56 20 25
