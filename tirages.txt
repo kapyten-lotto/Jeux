@@ -2,6 +2,8 @@
 # Pour ajouter des tirages : colle les nouvelles lignes sous la bonne section, puis « Commit changes ».
 
 # GAGNANTS
+17/12/2026 ; Monni ; 53 68 69 73 78
+17/12/2026 ; Afterwork ; 27 78 39 2 32
 17/12/2026 ; Soleil ; 45 36 66 82 70
 17/12/2026 ; Kado ; 49 36 14 10 58
 17/12/2026 ; Privilege ; 57 5 90 86 2
@@ -3309,6 +3311,8 @@
 01/01/2026 ; Day Off ; 46 74 17 44 40
 
 # MACHINE
+17/12/2026 ; Monni ; 26 3 17 10 83
+17/12/2026 ; Afterwork ; 62 16 54 17 80
 17/12/2026 ; Soleil ; 2 72 69 84 78
 17/12/2026 ; Kado ; 46 70 86 60 90
 17/12/2026 ; Privilege ; 11 85 60 16 64
