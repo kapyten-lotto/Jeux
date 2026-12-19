@@ -2,6 +2,7 @@
 # Pour ajouter des tirages : colle les nouvelles lignes sous la bonne section, puis « Commit changes ».
 
 # GAGNANTS
+19/12/2026 ; Diamant ; 67 16 77 24 80
 19/12/2026 ; Digital Reveil 7h ; 70 44 84 56 23
 19/12/2026 ; Soleil ; 16 89 88 80 70
 19/12/2026 ; Soutra ; 9 23 24 38 4
@@ -3328,6 +3329,7 @@
 01/01/2026 ; Day Off ; 46 74 17 44 40
 
 # MACHINE
+19/12/2026 ; Diamant ; 45 11 63 60 21
 19/12/2026 ; Digital Reveil 7h ; 43 73 4 27 68
 19/12/2026 ; Soleil ; 11 4 56 1 29
 19/12/2026 ; Soutra ; 44 20 45 36 87
