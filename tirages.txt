@@ -2,6 +2,8 @@
 # Pour ajouter des tirages : colle les nouvelles lignes sous la bonne section, puis « Commit changes ».
 
 # GAGNANTS
+20/12/2026 ; Awale ; 69 88 51 50 63
+20/12/2026 ; Afterwork ; 37 62 63 76 8
 20/12/2026 ; Soleil ; 47 58 49 48 20
 20/12/2026 ; Benediction ; 16 47 43 39 74
 20/12/2026 ; Prestige ; 21 64 20 80 61
@@ -3340,6 +3342,8 @@
 01/01/2026 ; Day Off ; 46 74 17 44 40
 
 # MACHINE
+20/12/2026 ; Awale ; 56 11 36 85 61
+20/12/2026 ; Afterwork ; 43 31 83 6 13
 20/12/2026 ; Soleil ; 87 38 69 85 46
 20/12/2026 ; Benediction ; 49 84 6 62 64
 20/12/2026 ; Prestige ; 12 49 28 48 38
