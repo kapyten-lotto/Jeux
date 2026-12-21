@@ -2,6 +2,7 @@
 # Pour ajouter des tirages : colle les nouvelles lignes sous la bonne section, puis « Commit changes ».
 
 # GAGNANTS
+21/12/2026 ; Digital Reveil 7h ; 23 22 75 41 4
 20/12/2026 ; Digital 23h ; 49 59 79 50 21
 20/12/2026 ; Digital 21h ; 4 49 15 75 64
 20/12/2026 ; Digital 22h ; 49 13 59 36 54
@@ -3345,6 +3346,7 @@
 01/01/2026 ; Day Off ; 46 74 17 44 40
 
 # MACHINE
+21/12/2026 ; Digital Reveil 7h ; 69 81 21 32 9
 20/12/2026 ; Digital 23h ; 65 1 40 41 37
 20/12/2026 ; Digital 21h ; 31 36 16 23 90
 20/12/2026 ; Digital 22h ; 8 46 40 62 22
