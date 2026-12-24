@@ -2,6 +2,8 @@
 # Pour ajouter des tirages : colle les nouvelles lignes sous la bonne section, puis « Commit changes ».
 
 # GAGNANTS
+23/12/2026 ; Digital 22h ; 19 72 36 73 84
+23/12/2026 ; Digital 23h ; 13 76 47 1 27
 23/12/2026 ; Digital 21h ; 40 39 18 44 58
 23/12/2026 ; Baraka ; 48 14 20 25 52
 23/12/2026 ; Afterwork ; 16 70 38 62 41
@@ -3370,6 +3372,8 @@
 01/01/2026 ; Day Off ; 46 74 17 44 40
 
 # MACHINE
+23/12/2026 ; Digital 22h ; 21 82 68 47 18
+23/12/2026 ; Digital 23h ; 41 20 60 2 9
 23/12/2026 ; Digital 21h ; 62 37 12 87 15
 23/12/2026 ; Baraka ; 28 16 43 37 72
 23/12/2026 ; Afterwork ; 18 59 2 56 53
