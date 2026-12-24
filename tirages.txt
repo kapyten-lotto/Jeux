@@ -2,6 +2,9 @@
 # Pour ajouter des tirages : colle les nouvelles lignes sous la bonne section, puis « Commit changes ».
 
 # GAGNANTS
+24/12/2026 ; Digital 21h ; 58 73 82 63 36
+24/12/2026 ; Monni ; 60 14 30 75 44
+24/12/2026 ; Afterwork ; 11 52 67 34 41
 24/12/2026 ; Kado ; 71 23 36 31 53
 24/12/2026 ; Privilege ; 32 46 59 62 67
 24/12/2026 ; Digital Reveil 7h ; 79 22 72 77 56
@@ -3376,6 +3379,9 @@
 01/01/2026 ; Day Off ; 46 74 17 44 40
 
 # MACHINE
+24/12/2026 ; Digital 21h ; 1 21 4 47 27
+24/12/2026 ; Monni ; 18 87 49 52 42
+24/12/2026 ; Afterwork ; 50 21 8 3 55
 24/12/2026 ; Kado ; 14 17 9 16 34
 24/12/2026 ; Privilege ; 55 33 8 87 5
 24/12/2026 ; Digital Reveil 7h ; 3 87 81 28 73
