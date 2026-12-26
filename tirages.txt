@@ -2,6 +2,9 @@
 # Pour ajouter des tirages : colle les nouvelles lignes sous la bonne section, puis « Commit changes ».
 
 # GAGNANTS
+26/12/2026 ; Special Weekend 3h ; 15 65 23 49 61
+26/12/2026 ; Digital Reveil 7h ; 78 54 50 39 29
+26/12/2026 ; Soleil ; 64 84 11 87 36
 26/12/2026 ; Special Weekend 1h ; 5 24 25 38 43
 25/12/2026 ; Digital 22h ; 15 44 57 45 76
 25/12/2026 ; Digital 23h ; 27 15 18 32 88
@@ -3391,6 +3394,9 @@
 01/01/2026 ; Day Off ; 46 74 17 44 40
 
 # MACHINE
+26/12/2026 ; Special Weekend 3h ; 57 30 11 36 47
+26/12/2026 ; Digital Reveil 7h ; 16 55 60 45 22
+26/12/2026 ; Soleil ; 90 16 46 39 83
 26/12/2026 ; Special Weekend 1h ; 84 41 55 6 75
 25/12/2026 ; Digital 22h ; 46 58 39 72 2
 25/12/2026 ; Digital 23h ; 7 3 59 90 69
